@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Dinesh Singh 👋
 
-<!--
-**DineshSingh06/DineshSingh06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student
 
-Here are some ideas to get you started:
+Currently learning Python and preparing for software development roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Technologies
+
+- Python
+- SQL (Learning)
+- Git & GitHub
+- Data Structures & Algorithms (Learning)
+
+## Projects
+
+- Expense Tracker (In Progress)
+- Student Management System (Planned)
+- DSA Practice Repository (Planned)
+
+## About Me
+
+- Interested in software development
+- Building projects to improve programming skills
+- Continuously learning and exploring new technologies
